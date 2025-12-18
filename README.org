@@ -1,0 +1,9 @@
+* reblocks-prometheus
+
+Prometheus metrics integration for the Reblocks web framework.
+
+|---------+-----------------------------------------------------------|
+| source  | git:https://github.com/40ants/reblocks-prometheus.git     |
+| commit  | 5263936                                                   |
+| systems | reblocks-prometheus                                       |
+|---------+-----------------------------------------------------------|
